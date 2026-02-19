@@ -41,7 +41,7 @@ boolc = True
 boold  = False
 print(type(boolc))  # bool 
 
-6. Binary
+6. # Binary
 byte1 = b"Harshita"
 print(byte1)
 print(type(byte1))
